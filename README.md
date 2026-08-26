@@ -7,7 +7,7 @@ the conformance level actually verified.
 **Pinned target:** Excalidraw plugin **v2.23.7**, Obsidian **1.12.7+**.
 
 ---
-
+[comment]: <> (this is a test)
 ## Why this exists
 
 `.excalidraw.md` files are a **synchronized multi-representation format**, not
